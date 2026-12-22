@@ -17,7 +17,7 @@ from pathlib import Path
 
 
 # This version's review, exactly as it should appear in entry.txt.
-TEXT = "Strength: you relocated me 6 times chasing 'better light,' including 11 days facing a wall. Development area: the window was 2 feet away the entire quarter."
+TEXT = "Attendance: you left for 19 days, told your neighbor 'just mist it,' and returned calling my 3 yellow leaves a growth opportunity. Final rating: needs supervision."
 
 
 # A review this short is a sentence or two, so the bounds are wide:
