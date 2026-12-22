@@ -1,7 +1,7 @@
 import os
 from pathlib import Path
 
-TEXT = 'Meets expectations: you watered me 4 times in 90 days, then apologized to my one surviving leaf like it was the whole team. Rating: 2/5 — promotion to the sunny sill denied.'
+TEXT = 'Communication: you tell me your problems nightly but ignored my drooping for 8 days, then flooded me twice in 1 hour. Verdict: great listener, unreliable manager.'
 
 def main():
     out = Path(os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"))
